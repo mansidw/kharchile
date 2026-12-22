@@ -1,4 +1,4 @@
-# iOS SMS Daily Expense Tracker (Scriptable + Shortcuts)
+# "Kharchile" an iOS SMS Daily Expense Tracker (Scriptable + Shortcuts)
 
 A **100% private, zero-backend** daily expense tracker for iPhone. Whenever a bank, credit card, UPI, or meal-card debit SMS arrives, Apple Shortcuts logs it locally to your iCloud Drive, your **Home Screen widget** updates with today's spend (automatically resetting to **₹0 at local midnight**), and tapping the widget opens a full **offline interactive dashboard**.
 
@@ -47,17 +47,17 @@ There are **zero external JavaScript/npm dependencies**—everything runs on nat
 
 ---
 
-### Step 2: Import `DailyExpenseTracker.js` into Scriptable
+### Step 2: Import `Kharchile.js` into Scriptable
 
 Choose either method on your iPhone:
 
 - **Option A (Fastest — Copy & Paste):**
-  1. Open [`DailyExpenseTracker.js`](./DailyExpenseTracker.js) in this repo and tap **Copy raw file**.
-  2. Open **Scriptable**, tap **`+`**, paste the code, and tap the title at the top to name it **`DailyExpenseTracker`**.
+  1. Open [`Kharchile.js`](./Kharchile.js) in this repo and tap **Copy raw file**.
+  2. Open **Scriptable**, tap **`+`**, paste the code, and tap the title at the top to name it **`Kharchile`**.
   3. Tap **Done**.
 
 - **Option B (Via iCloud Drive):**
-  1. Download `DailyExpenseTracker.js` and save it to **Files → iCloud Drive → Scriptable**.
+  1. Download `Kharchile.js` and save it to **Files → iCloud Drive → Scriptable**.
   2. Open **Scriptable**—the script appears automatically once iCloud syncs.
 
 Tap **Play (`▶`)** inside Scriptable once to confirm the dark interactive dashboard opens cleanly with `₹0`.
@@ -75,6 +75,7 @@ Tap **Play (`▶`)** inside Scriptable once to confirm the dark interactive dash
    - _Tip (iOS 27+):_ If you see `Configure "Sender" to enable this automation`, swipe left on `Sender is Sender` to delete it (or change `Sender` to `Message` and type `debited`).
 3. Turn **Run Immediately** ON (or **Confirm Before Run** OFF) and tap **Next → New Blank Automation**.
 4. Add a **Text** action and enter these exact 5 lines (inserting `Current Date` and `Content` as blue variables from above the keyboard):
+
    ```text
    ===START===
    [Current Date]
@@ -85,6 +86,7 @@ Tap **Play (`▶`)** inside Scriptable once to confirm the dark interactive dash
 
    - Tap the **`Current Date`** pill → set **Date Format** to **ISO 8601**.
    - Tap the **`Message`** variable pill (if it says `Message` instead of `Content`) → select **`Content`**.
+
 5. Add an **Append to Text File** action below **Text**:
    - Tap the **`Shortcuts`** folder pill → **Replace** → select **iCloud Drive → Scriptable** → **Open**.
    - Set **File Path** to `sms_inbox.txt`.
@@ -105,7 +107,7 @@ Repeat the exact same steps as `Check debit`, changing only the trigger keyword 
 1. Touch and hold an empty spot on your Home Screen → **Edit** (or **`+`**) → **Add Widget**.
 2. Search for **Scriptable** and add a **Small** (or **Medium**) widget.
 3. Long-press the newly added widget → **Edit Widget**:
-   - **Script:** `DailyExpenseTracker`
+   - **Script:** `Kharchile`
    - **When Interacting:** **`Run Script`** _(Required so tapping the widget opens the interactive dashboard instead of the Scriptable app library.)_
 
 ---
@@ -124,7 +126,7 @@ Repeat the exact same steps as `Check debit`, changing only the trigger keyword 
 
 ## Customization
 
-Edit the `CONFIG` block at the top of `DailyExpenseTracker.js`:
+Edit the `CONFIG` block at the top of `Kharchile.js`:
 
 ```javascript
 const CONFIG = {

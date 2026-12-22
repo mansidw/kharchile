@@ -3,7 +3,7 @@
 // icon-color: orange; icon-glyph: calculator;
 
 /**
- * Daily Expense Tracker (iOS Scriptable + Apple Shortcuts)
+ * Kharchile (iOS Scriptable + Apple Shortcuts)
  * 100% local, zero-backend SMS expense logger, Home Screen widget, and interactive dashboard.
  *
  * Dependencies: None (uses native iOS Scriptable APIs only).
@@ -576,7 +576,7 @@ function buildDashboardHTML(uiExpenses, todayKey) {
 <body>
   <div class="top-bar">
     <div class="title-wrap">
-      <h1>Expenses</h1>
+      <h1>Kharchile</h1>
       <p id="subtitle"></p>
     </div>
     <button class="add-btn" onclick="openModal()">+ Add</button>
