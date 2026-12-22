@@ -1,0 +1,7 @@
+# Personal expense logs & SMS buffer
+daily_expenses.json
+daily_expenses.csv
+sms_inbox.txt
+
+# OS junk
+.DS_Store
